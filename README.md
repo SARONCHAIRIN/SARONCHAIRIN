@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=200&section=header&text=Sarorn%20Chhairin&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Sarorn Chhairin"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=260&section=header&text=Sarorn%20Chhairin&fontSize=48&fontColor=ffffff&animation=twinkling&desc=Flutter%20Developer&descSize=20&descAlignY=60" width="100%" alt="Sarorn Chhairin"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=13B9FD&center=true&vCenter=true&width=600&lines=Flutter+Developer;Mobile+%7C+Web+%7C+REST+APIs;Based+in+Phnom+Penh%2C+Cambodia" alt="Typing animation"/>
 
@@ -9,9 +9,24 @@
 
 </div>
 
+<img src="https://komarev.com/ghpvc/?username=SARONCHAIRIN&color=02569B&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+
 ## 👨‍💻 About Me
 
+<img align="right" width="180" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium-Light%20Skin%20Tone.png" alt="Developer"/>
+
 I’m a Flutter developer in Phnom Penh, Cambodia. I build cross-platform apps and connect them to backend services, from real-time chat to household cost management.
+
+```dart
+class Developer {
+  final name = 'Sarorn Chhairin';
+  final role = 'Flutter Developer';
+  final location = 'Phnom Penh, Cambodia';
+  final focus = ['Mobile apps', 'Clean UI', 'Real-time features'];
+}
+```
+
+<br clear="right"/>
 
 ## 🛠️ Tech Stack
 
@@ -44,9 +59,18 @@ A responsive marketplace app for buying and selling.<br/>
   <img src="https://raw.githubusercontent.com/SARONCHAIRIN/project_e_shop/main/docs/screenshots/banner.png" width="100%" alt="E Shop banner"/>
 </a>
 
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SARONCHAIRIN/SARONCHAIRIN/output/snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/SARONCHAIRIN/SARONCHAIRIN/output/snake.svg" alt="Contribution snake animation"/>
+</picture>
+
 ## 📊 GitHub Activity
 
 <div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SARONCHAIRIN&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
 
 <img src="https://streak-stats.demolab.com?user=SARONCHAIRIN&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
