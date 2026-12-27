@@ -70,7 +70,7 @@ A responsive marketplace app for buying and selling.<br/>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SARONCHAIRIN&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
+<img src="https://raw.githubusercontent.com/SARONCHAIRIN/SARONCHAIRIN/output/activity.svg" width="100%" alt="Activity graph"/>
 
 <img src="https://streak-stats.demolab.com?user=SARONCHAIRIN&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
