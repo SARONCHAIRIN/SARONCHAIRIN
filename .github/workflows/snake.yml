@@ -15,6 +15,47 @@ jobs:
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
+      - name: Draw activity graph
+        shell: python
+        env:
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          import re, os, datetime, urllib.request
+          user = os.environ.get("GH_USER", "SARONCHAIRIN")
+          req = urllib.request.Request(f"https://github.com/users/{user}/contributions", headers={"User-Agent": "Mozilla/5.0"})
+          page = urllib.request.urlopen(req, timeout=30).read().decode()
+          ids = {}
+          for tag in re.findall(r"<td[^>]*data-date=[^>]*>", page):
+              d = re.search(r'data-date="([^"]+)"', tag).group(1)
+              i = re.search(r'id="([^"]+)"', tag).group(1)
+              ids[i] = d
+          days = {}
+          for i, text in re.findall(r'<tool-tip[^>]*for="([^"]+)"[^>]*>([^<]*)</tool-tip>', page):
+              if i in ids:
+                  n = re.match(r"\s*(\d+)", text)
+                  days[ids[i]] = int(n.group(1)) if n else 0
+          today = datetime.date.today().isoformat()
+          last = sorted((d, n) for d, n in days.items() if d <= today)[-30:]
+          if not last:
+              raise SystemExit("No contribution data found")
+          top = max(1, max(n for _, n in last))
+          pts = [(50 + i * 760 / max(1, len(last) - 1), 230 - n / top * 160) for i, (_, n) in enumerate(last)]
+          line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
+          dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="#13B9FD"/>' for x, y in pts)
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" font-family="sans-serif">
+          <style>.l{{stroke-dasharray:1;stroke-dashoffset:1;animation:d 3s ease forwards}}@keyframes d{{to{{stroke-dashoffset:0}}}}</style>
+          <rect width="860" height="280" rx="14" fill="#1a1b27"/>
+          <text x="50" y="40" fill="#fff" font-size="20">Activity, last 30 days: {sum(n for _, n in last)} contributions</text>
+          <line x1="50" y1="230" x2="810" y2="230" stroke="#444"/>
+          <text x="42" y="75" fill="#aaa" font-size="12" text-anchor="end">{top}</text>
+          <polygon points="50,230 {line} 810,230" fill="#13B9FD" opacity="0.15"/>
+          <polyline class="l" pathLength="1" points="{line}" fill="none" stroke="#13B9FD" stroke-width="3"/>{dots}
+          <text x="50" y="255" fill="#aaa" font-size="12">{last[0][0]}</text>
+          <text x="810" y="255" fill="#aaa" font-size="12" text-anchor="end">{last[-1][0]}</text>
+          </svg>'''
+          os.makedirs("dist", exist_ok=True)
+          open("dist/activity.svg", "w").write(svg)
+          print(len(last), "days written")
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
