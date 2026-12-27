@@ -1,16 +1,55 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**SARONCHAIRIN/SARONCHAIRIN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=200&section=header&text=Sarorn%20Chhairin&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Sarorn Chhairin"/>
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=13B9FD&center=true&vCenter=true&width=600&lines=Flutter+Developer;Mobile+%7C+Web+%7C+REST+APIs;Based+in+Phnom+Penh%2C+Cambodia" alt="Typing animation"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Portfolio](https://img.shields.io/badge/Portfolio-02569B?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-sarorn-chhairin.vercel.app)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1ApzpfNZqX/)
+
+</div>
+
+## 👨‍💻 About Me
+
+I’m a Flutter developer in Phnom Penh, Cambodia. I build cross-platform apps and connect them to backend services, from real-time chat to household cost management.
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,spring,nodejs,express,react,ts,tailwind,mysql,postgres,git,github,vscode,androidstudio&perline=8" alt="Tech stack"/>
+
+**Flutter:** Riverpod · BLoC · Provider · Dio · GoRouter · WebSocket/STOMP · FCM
+
+</div>
+
+## 🚀 Featured Projects
+
+### 💬 MYCHAT
+Real-time messaging app with JWT authentication, notifications and voice messages.<br/>
+`Flutter` `Riverpod` `Spring Boot` `MySQL`<br/>
+[📱 App](https://github.com/SARONCHAIRIN/MYCHAT-Flutter) · [⚙️ Backend](https://github.com/SARONCHAIRIN/MYCHAT)
+
+### 🍚 Household Food System
+Meal tracking and fair cost sharing, with member and admin workspaces.<br/>
+`Flutter` `BLoC` `React` `Node.js` `PostgreSQL`<br/>
+[📱 App](https://github.com/SARONCHAIRIN/household-food-system-flutter) · [🌐 Web](https://github.com/SARONCHAIRIN/household-food-system-web) · [⚙️ API](https://github.com/SARONCHAIRIN/household-food-system)
+
+### 🛍️ E Shop
+A responsive marketplace app for buying and selling.<br/>
+`Flutter` `Dart` `Riverpod` `Firebase`<br/>
+[📱 View project](https://github.com/SARONCHAIRIN/project_e_shop)
+
+<a href="https://github.com/SARONCHAIRIN/project_e_shop">
+  <img src="https://raw.githubusercontent.com/SARONCHAIRIN/project_e_shop/main/docs/screenshots/banner.png" width="100%" alt="E Shop banner"/>
+</a>
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=SARONCHAIRIN&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:13B9FD,100:02569B&height=100&section=footer" width="100%" alt=""/>
+
+</div>
