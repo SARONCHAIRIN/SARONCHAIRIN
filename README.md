@@ -32,9 +32,12 @@ class Developer {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,spring,nodejs,express,react,ts,tailwind,mysql,postgres,git,github,vscode,androidstudio&perline=8" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,spring,nodejs,express,react,ts,tailwind,mysql,postgres,git,github,jenkins,idea,vscode,docker,androidstudio&perline=10" alt="Tech stack"/>
+<br/>
+<img src="https://skills.syvixor.com/api/icons?i=xcode" height="48" alt="Xcode"/>
 
-**Flutter:** Riverpod · BLoC · Provider · Dio · GoRouter · WebSocket/STOMP · FCM
+**Flutter:** Riverpod · BLoC · Provider · Dio · GoRouter · WebSocket/STOMP · FCM  
+**Tools & IDEs:** Antigravity · DataGrip · Xcode · WebSocket · Docker
 
 </div>
 
@@ -48,12 +51,13 @@ Real-time messaging app with JWT authentication, notifications and voice message
 ### 🍚 Household Food System
 Meal tracking and fair cost sharing, with member and admin workspaces.<br/>
 `Flutter` `BLoC` `React` `Node.js` `PostgreSQL`<br/>
-[📱 App](https://github.com/SARONCHAIRIN/household-food-system-flutter) · [🌐 Web](https://github.com/SARONCHAIRIN/household-food-system-web) · [⚙️ API](https://github.com/SARONCHAIRIN/household-food-system)
+[📱 App](https://github.com/SARONCHAIRIN/household-food-system-flutter) · [🌐 Web](https://household-food-system-web.vercel.app/) · [⚙️ API](https://household-food-system-1.onrender.com)
 
 ### 🛍️ E Shop
 A responsive marketplace app for buying and selling.<br/>
 `Flutter` `Dart` `Riverpod` `Firebase`<br/>
-[📱 View project](https://github.com/SARONCHAIRIN/project_e_shop)
+[🌐 Web](https://eshop-nine-gilt.vercel.app) · [⚙️ API](https://e-shop-tmmh.onrender.com)
+
 
 <a href="https://github.com/SARONCHAIRIN/project_e_shop">
   <img src="https://raw.githubusercontent.com/SARONCHAIRIN/project_e_shop/main/docs/screenshots/banner.png" width="100%" alt="E Shop banner"/>
