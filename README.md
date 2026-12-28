@@ -1,13 +1,12 @@
 <div align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Sarorn Chhairin, Flutter Developer in Phnom Penh, Cambodia"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=260&section=header&text=Sarorn%20Chhairin&fontSize=48&fontColor=ffffff&animation=twinkling&desc=Flutter%20Developer&descSize=20&descAlignY=60" width="100%" alt="Sarorn Chhairin"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=13B9FD&center=true&vCenter=true&width=600&lines=Flutter+Developer;Mobile+%7C+Web+%7C+REST+APIs;Based+in+Phnom+Penh%2C+Cambodia" alt="Typing animation"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-02569B?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-sarorn-chhairin.vercel.app)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1ApzpfNZqX/)
 
-</div>
+
 
 <img src="https://komarev.com/ghpvc/?username=SARONCHAIRIN&color=02569B&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 
